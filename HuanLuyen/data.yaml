@@ -1,0 +1,14 @@
+path: D:/HK6_BaiTapVeNhan/DoAn/Deep/HuanLuyen
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names: ['alert', 'drowsy']
+
+roboflow:
+  workspace: khang-v-s-workspace
+  project: drowsiness-2kqfk-fl4yq
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/khang-v-s-workspace/drowsiness-2kqfk-fl4yq/dataset/1

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Super AI - Chống Ngủ Gật</title>
+    <style>
+        body { font-family: Arial; text-align: center; background-color: #f4f4f9; }
+        #ai-video { border: 4px solid #333; border-radius: 10px; max-width: 100%; }
+        .alert { color: red; font-weight: bold; font-size: 24px; animation: blink 1s infinite;}
+        .safe { color: green; font-weight: bold; font-size: 24px; }
+        @keyframes blink { 50% { opacity: 0; } }
+    </style>
+</head>
+<body>
+    <h1>Hệ Thống Giám Sát Tài Xế</h1>
+    <p id="status-text" class="safe">Đang kết nối Camera...</p>
+    
+    <img id="ai-video" src="" alt="Đang chờ video từ server..." width="640" height="480">
+    
+    <video id="raw-camera" autoplay playsinline style="display:none;"></video>
+    <canvas id="hidden-canvas" style="display:none;"></canvas>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
