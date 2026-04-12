@@ -94,7 +94,9 @@ if __name__ == "__main__":
     model.compile(loss="sparse_categorical_crossentropy", optimizer="adam", metrics=["accuracy"])
     
     # Lệnh này giúp máy tự động lưu lại phiên bản tốt nhất vào thư mục Web
-    thu_muc_luu = os.path.abspath("../Web/model/transformer_model.h5")
+    BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+    thu_muc_luu = os.path.join(BASE_DIR, "Web", "model", "transformer_model.h5")    
     checkpoint = tf.keras.callbacks.ModelCheckpoint(
         filepath=thu_muc_luu, 
         monitor="val_accuracy", 
